@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PaySphere | Payroll Management Simplified</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">
+        <span class="logo-icon">P</span>
+        PaySphere
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#how">How It Works</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">☾</button>
+        <a href="login.html" class="btn btn-outline">Login</a>
+        <a href="register.html" class="btn btn-primary">Get Started</a>
+    </div>
+</header>
+
+<main>
+    <section class="hero section" id="home">
+        <div class="hero-content">
+            <span class="eyebrow">SMARTER PAYROLL MANAGEMENT</span>
+            <h1>Payroll Management,<br><span>Simplified.</span></h1>
+
+            <p>
+                Manage employees, automate payroll calculations,
+                and keep every payment organized — all in one place.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="register.html" class="btn btn-primary">Get Started →</a>
+                <a href="#features" class="btn btn-outline">Explore Features</a>
+            </div>
+
+            <div class="hero-trust">
+                <span>✓ Employee management</span>
+                <span>✓ Organized payroll</span>
+                <span>✓ Secure access</span>
+            </div>
+        </div>
+
+        <div class="dashboard-preview">
+            <div class="preview-top">
+                <div>
+                    <small>PAYSPHERE OVERVIEW</small>
+                    <h3>Payroll Dashboard</h3>
+                </div>
+                <span class="live-dot">● Preview</span>
+            </div>
+
+            <div class="preview-stats">
+                <div class="preview-card">
+                    <span>Total Employees</span>
+                    <strong>128</strong>
+                    <small>Illustrative preview</small>
+                </div>
+                <div class="preview-card">
+                    <span>Monthly Payroll</span>
+                    <strong>Rs. 2.4M</strong>
+                    <small>Illustrative preview</small>
+                </div>
+                <div class="preview-card">
+                    <span>Pending Payments</span>
+                    <strong>08</strong>
+                    <small>Illustrative preview</small>
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <div class="chart-heading">
+                    <strong>Salary Overview</strong>
+                    <span>Sample data</span>
+                </div>
+                <div class="chart-bars">
+                    <div style="height:42%"><span>Jan</span></div>
+                    <div style="height:62%"><span>Feb</span></div>
+                    <div style="height:48%"><span>Mar</span></div>
+                    <div style="height:78%"><span>Apr</span></div>
+                    <div style="height:65%"><span>May</span></div>
+                    <div style="height:90%"><span>Jun</span></div>
+                </div>
+            </div>
+
+            <div class="activity-card">
+                <strong>Recent Payroll Activity</strong>
+                <div class="activity-row">
+                    <span class="activity-icon">✓</span>
+                    <div><b>Monthly payroll</b><small>Sample activity</small></div>
+                    <span class="status">Processed</span>
+                </div>
+                <div class="activity-row">
+                    <span class="activity-icon violet">↗</span>
+                    <div><b>Salary calculation</b><small>Sample activity</small></div>
+                    <span class="status pending">Preview</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section features-section" id="features">
+        <div class="section-heading">
+            <span class="eyebrow">WHAT PAYSPHERE OFFERS</span>
+            <h2>Everything you need to manage payroll</h2>
+            <p>Simple tools to organize employee information and payroll operations.</p>
+        </div>
+
+        <div class="feature-grid">
+            <article class="feature-card">
+                <div class="feature-icon">♙</div>
+                <h3>Employee Management</h3>
+                <p>Keep employee profiles and records organized in one place.</p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon">↻</div>
+                <h3>Automated Payroll</h3>
+                <p>Manage monthly payroll calculations through a structured process.</p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon">▤</div>
+                <h3>Salary Calculations</h3>
+                <p>Calculate regular pay, overtime, deductions and net salary.</p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon">▧</div>
+                <h3>Payslip Generation</h3>
+                <p>Generate clear payslips containing employee salary details.</p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon">♙</div>
+                <h3>Secure Authentication</h3>
+                <p>Separate account access for authorized payroll staff and Admin.</p>
+            </article>
+
+            <article class="feature-card">
+                <div class="feature-icon">◷</div>
+                <h3>Payroll History</h3>
+                <p>Keep track of processed payroll records and monthly summaries.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="section workflow-section" id="how">
+        <div class="section-heading">
+            <span class="eyebrow">SIMPLE WORKFLOW</span>
+            <h2>How PaySphere works</h2>
+            <p>Three simple steps to organize your payroll operations.</p>
+        </div>
+
+        <div class="workflow-grid">
+            <article class="workflow-card">
+                <span class="step-number">01</span>
+                <div class="workflow-icon">♙</div>
+                <h3>Manage Employees</h3>
+                <p>Add employee information and maintain organized records.</p>
+            </article>
+
+            <article class="workflow-card">
+                <span class="step-number">02</span>
+                <div class="workflow-icon">▤</div>
+                <h3>Process Payroll</h3>
+                <p>Calculate salaries, overtime and deductions for each month.</p>
+            </article>
+
+            <article class="workflow-card">
+                <span class="step-number">03</span>
+                <div class="workflow-icon">▧</div>
+                <h3>Generate Payslips</h3>
+                <p>Generate payslips and review processed payroll records.</p>
+            </article>
+        </div>
+    </section>
+
+    <section class="section about-section" id="about">
+        <div class="about-content">
+            <span class="eyebrow">ABOUT PAYSPHERE</span>
+            <h2>Less paperwork. More organized payroll.</h2>
+            <p>
+                PaySphere is an employee payroll management solution
+                designed to simplify employee records, salary calculations
+                and payroll administration.
+            </p>
+            <p>
+                Its goal is to make routine payroll tasks easier to manage
+                through a clear and organized system.
+            </p>
+            <a href="register.html" class="btn btn-primary">Get Started →</a>
+        </div>
+        <div class="about-visual">
+            <div class="about-symbol">P</div>
+            <h3>One organized payroll workspace</h3>
+            <p>Employee records · Salary calculations · Payroll history</p>
+        </div>
+    </section>
+
+    <section class="cta-section section">
+        <span class="eyebrow">GET STARTED WITH PAYSPHERE</span>
+        <h2>Ready to Simplify Your Payroll?</h2>
+        <p>Bring employee records and payroll operations together.</p>
+        <a href="register.html" class="btn btn-light">Get Started →</a>
+    </section>
+</main>
+
+<footer class="footer" id="contact">
+    <div class="footer-main">
+        <div class="footer-brand">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">P</span>
+                PaySphere
+            </a>
+            <p>Payroll management, made simpler and more organized.</p>
+        </div>
+
+        <div>
+            <h4>Quick Links</h4>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#how">How It Works</a>
+            <a href="#about">About</a>
+        </div>
+
+        <div>
+            <h4>Features</h4>
+            <a href="#features">Employees</a>
+            <a href="#features">Payroll</a>
+            <a href="#features">Salary Calculations</a>
+            <a href="#features">Payslips</a>
+        </div>
+
+        <div>
+            <h4>Account</h4>
+            <a href="login.html">Login</a>
+            <a href="register.html">Register</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <span>© 2026 PaySphere. All rights reserved.</span>
+        <span>Designed for organized payroll management.</span>
+    </div>
+</footer>
+
+</body>
+</html>

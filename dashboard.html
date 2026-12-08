@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101B35">
+
+    <title>PaySphere | Dashboard</title>
+
+    <!-- Existing Phase 1 CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body class="app-body">
+
+    <div class="app-shell">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <a class="logo side-logo" href="index.html">
+                <span class="logo-icon">P</span>
+                <span>PaySphere</span>
+            </a>
+
+            <div class="side-caption">WORKSPACE</div>
+
+            <nav id="sideNav" class="side-nav">
+
+                <a href="#" class="nav-link active">
+                    <span>▦</span>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span>♙</span>
+                    <span>Employees</span>
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span>▤</span>
+                    <span>Payroll</span>
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span>◷</span>
+                    <span>Payroll History</span>
+                </a>
+
+                <a href="#" class="nav-link">
+                    <span>▧</span>
+                    <span>Payslips</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="profile-mini">
+
+                    <span class="avatar" id="avatar">P</span>
+
+                    <div>
+                        <strong id="sideName">Loading...</strong>
+                        <small id="sideRole">Account</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <div class="app-main">
+
+            <!-- TOP NAVIGATION -->
+            <header class="app-topbar">
+
+                <div class="top-left">
+
+                    <button
+                        class="icon-btn mobile-menu"
+                        id="mobileMenu"
+                        type="button"
+                        aria-label="Open navigation"
+                    >
+                        ☰
+                    </button>
+
+                    <div>
+                        <div class="crumb">
+                            PAYSPHERE / WORKSPACE
+                        </div>
+
+                        <h1 id="pageTitle">
+                            Dashboard
+                        </h1>
+                    </div>
+
+                </div>
+
+
+                <div class="top-actions">
+
+                    <!-- THEME BUTTON -->
+                    <button
+                        class="theme-toggle"
+                        id="themeToggle"
+                        type="button"
+                        title="Change theme"
+                    >
+                        ☾
+                    </button>
+
+                    <!-- NOTIFICATIONS -->
+                    <button
+                        class="icon-btn"
+                        id="notifications"
+                        type="button"
+                        title="Notifications"
+                    >
+                        ♧
+                    </button>
+
+                    <!-- USER PROFILE -->
+                    <div class="top-user">
+
+                        <span class="avatar" id="topAvatar">
+                            P
+                        </span>
+
+                        <span id="topName">
+                            User
+                        </span>
+
+                    </div>
+
+                    <!-- LOGOUT -->
+                    <button
+                        class="btn btn-outline logout-btn"
+                        id="logoutButton"
+                        type="button"
+                    >
+                        Logout
+                    </button>
+
+                </div>
+
+            </header>
+
+
+            <!-- DASHBOARD WORKSPACE -->
+            <main
+                class="workspace"
+                id="workspace"
+                tabindex="-1"
+            >
+
+                <div class="loading-state">
+                    Loading your PaySphere workspace...
+                </div>
+
+            </main>
+
+
+            <!-- NOTIFICATION MESSAGES -->
+            <div
+                id="toast"
+                class="toast"
+                role="status"
+                aria-live="polite"
+            ></div>
+
+        </div>
+
+    </div>
+
+
+    <!-- MOBILE SIDEBAR OVERLAY -->
+    <div
+        class="mobile-shade"
+        id="mobileShade"
+    ></div>
+
+
+    <!-- JAVASCRIPT FILES -->
+    <script src="js/dashboard-api.js"></script>
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>
